@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do Application</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>To-Do Application</h1>
+
+    <form id="task-form" class="task-form">
+      <label for="task-input">New task</label>
+      <div class="form-row">
+        <input type="text" id="task-input" placeholder="What do you need to do?" autocomplete="off">
+        <button type="submit" id="add-button" disabled>Add</button>
+      </div>
+      <p id="form-error" class="form-error" role="alert"></p>
+    </form>
+
+    <p id="task-count" class="task-count"></p>
+    <p id="message" class="message" role="status"></p>
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
